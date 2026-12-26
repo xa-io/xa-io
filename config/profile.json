@@ -17,7 +17,8 @@
     "stats": true,
     "calendar": true,
     "languages": true,
-    "releases": true, "recent": true
+    "releases": true,
+    "recent": true
   },
   "exclude": [
     "xa-io"
@@ -30,16 +31,8 @@
       "Plugin feed and installation guide"
     ],
     [
-      "ffxiv-tools",
-      "Utilities, scripts and legacy projects"
-    ],
-    [
       "discord-omnibot",
       "Community tools for Discord"
-    ],
-    [
-      "XA-HUD-Navigator",
-      "In-game UI inspection workspace"
     ]
   ]
 }
