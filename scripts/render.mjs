@@ -69,7 +69,7 @@ body+=panel('calendar',960,188,num(d.total)+' contributions since '+d.days[0][0]
  txt(4,166,num(d.total)+' contributions',20,fg,650)+txt(250,166,d.days[0][0]+'  —  '+d.days.at(-1)[0],17,m)+txt(746,166,'Less',16,m)+loop(5,i=>box(792+i*21,152,16,16,colors[i]))+txt(905,166,'More',16,m)
 })+'\n'
 }
-if(s.stats)body+=panel('stats',960,110,'Public repository totals', (bg,card,line,fg,m,a)=>['Repositories','Stars','Forks','GitHub downloads'].map((label,i)=>box(1+i*242,2,231,102,card,12,line)+txt(116+i*242,49,num([repos.length,sum('stars'),sum('forks'),sum('downloads')][i]),32,a,700,'middle')+txt(116+i*242,81,label,17,fg,500,'middle')).join(''))+'\n'
+if(s.stats)body+=panel('stats',960,110,'Public repository totals', (bg,card,line,fg,m,a)=>['Repositories','Stars','Forks','Package downloads'].map((label,i)=>box(1+i*242,2,231,102,card,12,line)+txt(116+i*242,49,num([repos.length,sum('stars'),sum('forks'),sum('downloads')][i]),32,a,700,'middle')+txt(116+i*242,81,label,17,fg,500,'middle')).join(''))+'\n'
 if(s.languages){
 const bytes={}
 for(const r of repos)for(const [k,v] of Object.entries(r.languages))bytes[k]=(bytes[k]||0)+v

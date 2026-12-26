@@ -1,0 +1,17 @@
+{
+  "XA-Database": [
+    "^latest\\.zip$"
+  ],
+  "XA-Slave": [
+    "^latest\\.zip$"
+  ],
+  "XA-HUD-Navigator": [
+    "^latest\\.zip$"
+  ],
+  "Aethertek-Plugin-Manager": [
+    "^latest\\.zip$"
+  ],
+  "XA-Zod": [
+    "^latest\\.zip$"
+  ]
+}

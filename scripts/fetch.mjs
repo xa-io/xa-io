@@ -1,3 +1,4 @@
+import {isPackage} from './packages.mjs'
 import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
@@ -42,7 +43,7 @@ for(const r of await pages('/users/xa-io/repos?type=owner')){
  let downloads=0
  for(const x of releases){
  const assets=x.assets.length>=30?await pages(path+'/releases/'+x.id+'/assets'):x.assets
- for(const a of assets) downloads+=a.download_count
+ for(const a of assets) if(isPackage(r.name,a.name)) downloads+=a.download_count
  }
  const last=releases.filter(x=>!x.prerelease).sort((a,b)=>b.published_at.localeCompare(a.published_at))[0]
  repos.push({name:r.name,stars:r.stargazers_count,forks:r.forks_count,push:r.pushed_at,tag:last?.tag_name,downloads,languages})
