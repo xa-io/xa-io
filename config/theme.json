@@ -1,0 +1,30 @@
+{
+  "font": "Segoe UI, Arial, sans-serif",
+  "accent": "#27dfce",
+  "purple": "#9670ff",
+  "hero": "#080d18",
+  "dark": [
+    "#0d1117",
+    "#161c26",
+    "#303945",
+    "#f1f5fa",
+    "#a5b2c4",
+    "#2bdaca"
+  ],
+  "light": [
+    "#ffffff",
+    "#f6f8fa",
+    "#d0d7de",
+    "#172031",
+    "#536278",
+    "#00776e"
+  ],
+  "palette": [
+    "#21caba",
+    "#946dff",
+    "#579df6",
+    "#ffb65e",
+    "#ea789d",
+    "#7c90a7"
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  [
+    "XA Sub Manager",
+    "Schedule clients and track voyages.",
+    "xa-sub-manager",
+    "XA-Sub",
+    "XA-Sub-Manager"
+  ],
+  [
+    "XA Dashboard",
+    "Browse live character data locally.",
+    "xa-dashboard",
+    "XA-Dashboard",
+    "XA-Dashboard"
+  ],
+  [
+    "Auto 2FA Launcher",
+    "Enter one-time codes in XIVLauncher.",
+    "auto-2fa-launcher",
+    "XA-2FA",
+    ""
+  ]
+]

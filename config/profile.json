@@ -1,0 +1,45 @@
+{
+  "intro": "I build desktop apps and Dalamud plugins for Final Fantasy XIV.",
+  "links": {
+    "Aethertek": "https://aethertek.io/",
+    "Plugins": "https://github.com/xa-io/MyDalamudPlugins",
+    "Documentation": "https://aethertek.io/plugins/plugin-management.html",
+    "Discord": "https://discord.gg/g2NmYxPQCa",
+    "Repositories": "https://github.com/xa-io?tab=repositories"
+  },
+  "sections": {
+    "banner": true,
+    "intro": true,
+    "links": true,
+    "apps": true,
+    "plugins": true,
+    "projects": true,
+    "stats": true,
+    "calendar": true,
+    "languages": true,
+    "releases": true, "recent": true
+  },
+  "exclude": [
+    "xa-io"
+  ],
+  "animation": 1,
+  "banner": "assets/banner.svg",
+  "projects": [
+    [
+      "MyDalamudPlugins",
+      "Plugin feed and installation guide"
+    ],
+    [
+      "ffxiv-tools",
+      "Utilities, scripts and legacy projects"
+    ],
+    [
+      "discord-omnibot",
+      "Community tools for Discord"
+    ],
+    [
+      "XA-HUD-Navigator",
+      "In-game UI inspection workspace"
+    ]
+  ]
+}

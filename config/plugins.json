@@ -1,0 +1,37 @@
+[
+  [
+    "XA Database",
+    "Find gear and items across characters.",
+    "xa-database",
+    "XA-Database",
+    "XA-Database"
+  ],
+  [
+    "XA Slave",
+    "Coordinate transfers and restocking.",
+    "xa-slave",
+    "XA-Slave",
+    "XA-Slave"
+  ],
+  [
+    "XA HUD Navigator",
+    "Inspect UI nodes and game data.",
+    "xa-hud-navigator",
+    "XA-HUD-Navigator",
+    "XA-HUD-Navigator"
+  ],
+  [
+    "Aethertek Plugin Manager",
+    "Check and update development plugins.",
+    "plugin-management",
+    "aethertek-plugin-manager",
+    "Aethertek-Plugin-Manager"
+  ],
+  [
+    "XA Zod",
+    "Private access · see plugin details.",
+    "xa-zod",
+    "Aethertek",
+    "XA-Zod"
+  ]
+]
